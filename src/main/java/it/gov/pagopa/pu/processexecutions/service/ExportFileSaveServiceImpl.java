@@ -34,19 +34,20 @@ public class ExportFileSaveServiceImpl implements ExportFileSaveService {
 
     ExportFile<R> saved = repository.save(
       requestMapper.map(requestDTO, operatorExternalId,
-        (ExportFile<R>) createExportFileByType(requestDTO.getExportFileType())));
+        createExportFileByType(requestDTO.getExportFileType())));
 
     exportFileService.invokeExportFileWorkflow(saved, accessToken);
 
     return saved;
   }
 
-  private ExportFile<?> createExportFileByType(ExportFileTypeEnum fileType) {
+  @SuppressWarnings("unchecked") // tested through unit tests, the cast is safe
+  private <R extends ExportFile<?>> R createExportFileByType(ExportFileTypeEnum fileType) {
     return switch (fileType) {
-      case CLASSIFICATIONS -> new ClassificationsExportFile();
-      case PAID -> new PaidExportFile();
-      case PAYMENTS_REPORTING -> new PaymentsReportingExportFile();
-      case RECEIPTS_ARCHIVING -> new ReceiptsArchivingExportFile();
+      case CLASSIFICATIONS -> (R) new ClassificationsExportFile();
+      case PAID -> (R) new PaidExportFile();
+      case PAYMENTS_REPORTING -> (R) new PaymentsReportingExportFile();
+      case RECEIPTS_ARCHIVING -> (R) new ReceiptsArchivingExportFile();
     };
   }
 }
