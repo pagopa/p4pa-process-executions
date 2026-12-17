@@ -109,6 +109,7 @@ class ExportFileTest {
     String serialized = objectMapper.writeValueAsString(exportFile);
     ExportFile<?> result = objectMapper.readValue(serialized, ExportFile.class);
 
+    Assertions.assertEquals(ExportFileTypeEnum.PAID, result.getExportFileType());
     Assertions.assertEquals(exportFile, result);
   }
 }
