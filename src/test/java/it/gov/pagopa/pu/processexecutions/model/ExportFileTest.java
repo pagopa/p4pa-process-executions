@@ -1,8 +1,6 @@
 package it.gov.pagopa.pu.processexecutions.model;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import io.swagger.v3.oas.annotations.media.Schema;
 import it.gov.pagopa.pu.processexecutions.config.json.JsonConfig;
 import it.gov.pagopa.pu.processexecutions.enums.ExportFileTypeEnum;
@@ -14,6 +12,7 @@ import org.hibernate.type.SqlTypes;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.core.ResolvableType;
+import tools.jackson.databind.ObjectMapper;
 
 import java.util.Arrays;
 import java.util.Map;
@@ -29,7 +28,7 @@ class ExportFileTest {
     ExportFileTypeEnum.RECEIPTS_ARCHIVING, Pair.of(ReceiptsArchivingExportFile.class, ReceiptsArchivingExportFileFilter.class)
   );
 
-  private final ObjectMapper objectMapper = new JsonConfig().objectMapper();
+  private final ObjectMapper objectMapper = new JsonConfig().objectMapperJackson3();
 
   @Test
   void testExpectedMapIsCompleted() {
@@ -100,7 +99,7 @@ class ExportFileTest {
   }
 
   @Test
-  void testSerialization() throws JsonProcessingException {
+  void testSerialization() {
     PaidExportFileFilter filterFields = PaidExportFileFilter.builder()
       .debtPositionTypeOrgId(1L)
       .build();
