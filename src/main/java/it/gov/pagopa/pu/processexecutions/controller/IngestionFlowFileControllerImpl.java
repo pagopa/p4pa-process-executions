@@ -4,8 +4,8 @@ import it.gov.pagopa.pu.processexecutions.controller.generated.IngestionFlowFile
 import it.gov.pagopa.pu.processexecutions.dto.generated.IngestionFlowFileRequestDTO;
 import it.gov.pagopa.pu.processexecutions.enums.IngestionFlowFileTypeEnum;
 import it.gov.pagopa.pu.processexecutions.service.IngestionFlowFileRequestService;
-import it.gov.pagopa.pu.processexecutions.util.IngestionFlowFileConstants;
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtils;
+import it.gov.pagopa.pu.processexecutions.utils.IngestionFlowFileConstants;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtils;
 import java.net.URI;
 import java.util.List;
 

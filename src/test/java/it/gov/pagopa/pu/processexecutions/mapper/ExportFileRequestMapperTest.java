@@ -8,8 +8,8 @@ import it.gov.pagopa.pu.processexecutions.exception.ExportFlowFileVersionNotSupp
 import it.gov.pagopa.pu.processexecutions.model.exportfile.PaidExportFile;
 import it.gov.pagopa.pu.processexecutions.model.exportfile.PaidExportFileFilter;
 import it.gov.pagopa.pu.processexecutions.model.exportfile.PaidExportFileVersion;
-import it.gov.pagopa.pu.processexecutions.util.ExportConstants;
-import it.gov.pagopa.pu.processexecutions.util.TestUtils;
+import it.gov.pagopa.pu.processexecutions.utils.ExportConstants;
+import it.gov.pagopa.pu.processexecutions.utils.TestUtils;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 

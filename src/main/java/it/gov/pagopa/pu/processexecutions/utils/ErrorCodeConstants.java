@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.processexecutions.util;
+package it.gov.pagopa.pu.processexecutions.utils;
 
 public class ErrorCodeConstants {
   private ErrorCodeConstants() {}

@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.processexecutions.util;
+package it.gov.pagopa.pu.processexecutions.utils;
 
 import it.gov.pagopa.pu.processexecutions.config.rest.HttpClientConfig;
 import org.apache.hc.client5.http.HttpRoute;

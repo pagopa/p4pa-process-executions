@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.processexecutions.config.rest;
 
 import it.gov.pagopa.pu.processexecutions.dto.generated.ErrorFieldDTO;
 import it.gov.pagopa.pu.processexecutions.exception.common.*;
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtils;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtils;
 import jakarta.annotation.Nonnull;
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;

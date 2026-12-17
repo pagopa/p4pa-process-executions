@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.processexecutions.performancelogger;
 
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtils;
-import it.gov.pagopa.pu.processexecutions.util.Utilities;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtils;
+import it.gov.pagopa.pu.processexecutions.utils.Utilities;
 import jakarta.annotation.Nonnull;
 import org.springframework.http.HttpRequest;
 import org.springframework.http.client.ClientHttpRequestExecution;

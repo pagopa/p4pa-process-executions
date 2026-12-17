@@ -9,10 +9,10 @@ import it.gov.pagopa.pu.processexecutions.exception.InvalidParamException;
 import it.gov.pagopa.pu.processexecutions.exception.InvalidTimeRangeException;
 import it.gov.pagopa.pu.processexecutions.model.exportfile.*;
 import it.gov.pagopa.pu.processexecutions.service.ExportFileSaveService;
-import it.gov.pagopa.pu.processexecutions.util.ErrorCodeConstants;
-import it.gov.pagopa.pu.processexecutions.util.ExportConstants;
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtils;
-import it.gov.pagopa.pu.processexecutions.util.Utilities;
+import it.gov.pagopa.pu.processexecutions.utils.ErrorCodeConstants;
+import it.gov.pagopa.pu.processexecutions.utils.ExportConstants;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtils;
+import it.gov.pagopa.pu.processexecutions.utils.Utilities;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.ResponseEntity;
@@ -22,7 +22,7 @@ import java.net.URI;
 import java.time.temporal.ChronoUnit;
 import java.util.List;
 
-import static it.gov.pagopa.pu.processexecutions.util.Utilities.isDateFilterConfigured;
+import static it.gov.pagopa.pu.processexecutions.utils.Utilities.isDateFilterConfigured;
 
 @RestController
 @Slf4j

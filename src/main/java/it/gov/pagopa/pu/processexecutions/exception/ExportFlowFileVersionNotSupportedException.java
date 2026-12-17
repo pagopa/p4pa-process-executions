@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.processexecutions.exception;
 
 import it.gov.pagopa.pu.processexecutions.exception.common.BaseBusinessException;
-import it.gov.pagopa.pu.processexecutions.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.processexecutions.utils.ErrorCodeConstants;
 
 public class ExportFlowFileVersionNotSupportedException extends BaseBusinessException {
 
