@@ -286,7 +286,7 @@ tasks.register<org.openapitools.generator.gradle.plugin.tasks.GenerateTask>("ope
       "additionalModelTypeAnnotations" to "@lombok.experimental.SuperBuilder"
     )
   )
-  library.set("resttemplate")
+  library.set("restclient")
 }
 
 tasks.register<org.openapitools.generator.gradle.plugin.tasks.GenerateTask>("openApiGenerateCLASSIFICATIONS") {
@@ -325,7 +325,7 @@ tasks.register<org.openapitools.generator.gradle.plugin.tasks.GenerateTask>("ope
       "additionalModelTypeAnnotations" to "@lombok.experimental.SuperBuilder"
     )
   )
-  library.set("resttemplate")
+  library.set("restclient")
   typeMappings.set(
     mapOf(
       "LocalDateTime" to "java.time.LocalDateTime"

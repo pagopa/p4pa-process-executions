@@ -3,7 +3,6 @@ package it.gov.pagopa.pu.processexecutions.connector.workflowhub.config;
 import it.gov.pagopa.pu.processexecutions.config.rest.HttpClientErrorJsonBodyHandler;
 import it.gov.pagopa.pu.processexecutions.connector.workflowhub.mapper.WorkflowErrorDTOMapper;
 import it.gov.pagopa.pu.workflowhub.generated.ApiClient;
-import it.gov.pagopa.pu.workflowhub.generated.BaseApi;
 import it.gov.pagopa.pu.workflowhub.client.generated.ExportFileApi;
 import it.gov.pagopa.pu.workflowhub.client.generated.IngestionFlowApi;
 import it.gov.pagopa.pu.workflowhub.dto.generated.WorkflowErrorDTO;
@@ -24,18 +23,14 @@ public class WorkflowHubApisHolder {
 
     public WorkflowHubApisHolder(
       WorkflowHubApiClientConfig clientConfig,
-      RestTemplateBuilder restTemplateBuilder,
+      RestClient.Builder restClientBuilder,
       JsonMapper jsonMapper
     ) {
-      RestTemplate restTemplate = restTemplateBuilder.build();
-        ApiClient apiClient = new ApiClient(restTemplate);
-      apiClient.setBasePath(clientConfig.getBaseUrl());
-      apiClient.setBearerToken(bearerTokenHolder::get);
-      apiClient.setMaxAttemptsForRetry(Math.max(1, clientConfig.getMaxAttempts()));
-      apiClient.setWaitTimeMillis(clientConfig.getWaitTimeMillis());
-      restTemplate.setErrorHandler(new HttpClientErrorJsonBodyHandler<>(jsonMapper, "WORKFLOW-HUB", clientConfig.isPrintBodyWhenError(),
-        WorkflowErrorDTO.class, WorkflowErrorDTOMapper::map)
-      );
+      RestClient restClient = clientConfig.buildRestClient(restClientBuilder,
+        new HttpClientErrorJsonBodyHandler<>(jsonMapper, "WORKFLOW-HUB", WorkflowErrorDTO.class, WorkflowErrorDTOMapper::map));
+        ApiClient apiClient = new ApiClient(restClient);
+        apiClient.setBasePath(clientConfig.getBaseUrl());
+        apiClient.setBearerToken(bearerTokenHolder::get);
 
         this.ingestionFlowApi = new IngestionFlowApi(apiClient);
       this.exportFileApi = new ExportFileApi(apiClient);
@@ -56,7 +51,7 @@ public class WorkflowHubApisHolder {
       return getApi(accessToken, exportFileApi);
     }
 
-    private <T extends BaseApi> T getApi(String accessToken, T api) {
+    private <T> T getApi(String accessToken, T api) {
         bearerTokenHolder.set(accessToken);
         return api;
     }
