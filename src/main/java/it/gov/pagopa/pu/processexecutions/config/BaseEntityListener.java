@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.processexecutions.config;
 
 import it.gov.pagopa.pu.processexecutions.model.BaseEntity;
-import it.gov.pagopa.pu.processexecutions.util.Utilities;
+import it.gov.pagopa.pu.processexecutions.utils.Utilities;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
 

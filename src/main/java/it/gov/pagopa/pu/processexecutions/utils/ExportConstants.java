@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.processexecutions.util;
+package it.gov.pagopa.pu.processexecutions.utils;
 
 import it.gov.pagopa.pu.processexecutions.enums.ExportFileTypeEnum;
 import it.gov.pagopa.pu.processexecutions.model.exportfile.ClassificationsExportFileVersion;

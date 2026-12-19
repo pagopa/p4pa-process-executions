@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.processexecutions.util;
+package it.gov.pagopa.pu.processexecutions.utils;
 
 import it.gov.pagopa.pu.processexecutions.dto.LocalDateIntervalFilter;
 import it.gov.pagopa.pu.processexecutions.dto.OffsetDateTimeIntervalFilter;

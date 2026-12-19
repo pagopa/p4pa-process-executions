@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.processexecutions.dto.generated.ProcessExecutionsErrorDT
 import it.gov.pagopa.pu.processexecutions.dto.generated.ErrorFieldDTO;
 import it.gov.pagopa.pu.processexecutions.exception.transcoder.ExceptionMessageTranscoded;
 import it.gov.pagopa.pu.processexecutions.exception.transcoder.ExceptionMessageTranscoderService;
-import it.gov.pagopa.pu.processexecutions.util.Utilities;
+import it.gov.pagopa.pu.processexecutions.utils.Utilities;
 import jakarta.persistence.RollbackException;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

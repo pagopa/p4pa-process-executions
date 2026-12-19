@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.processexecutions;
 
-import it.gov.pagopa.pu.processexecutions.util.Constants;
+import it.gov.pagopa.pu.processexecutions.utils.Constants;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration;

@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.processexecutions.config;
 
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtils;
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtilsTest;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtils;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtilsTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;

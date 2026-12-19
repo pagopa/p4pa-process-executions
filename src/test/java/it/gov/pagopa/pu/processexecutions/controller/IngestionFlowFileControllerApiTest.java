@@ -5,8 +5,8 @@ import it.gov.pagopa.pu.processexecutions.dto.generated.IngestionFlowFileRequest
 import it.gov.pagopa.pu.processexecutions.enums.IngestionFlowFileTypeEnum;
 import it.gov.pagopa.pu.processexecutions.model.IngestionFlowFile;
 import it.gov.pagopa.pu.processexecutions.service.IngestionFlowFileRequestService;
-import it.gov.pagopa.pu.processexecutions.util.IngestionFlowFileConstants;
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtilsTest;
+import it.gov.pagopa.pu.processexecutions.utils.IngestionFlowFileConstants;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtilsTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;

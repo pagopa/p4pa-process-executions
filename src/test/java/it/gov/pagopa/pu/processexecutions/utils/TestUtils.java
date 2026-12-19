@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.processexecutions.util;
+package it.gov.pagopa.pu.processexecutions.utils;
 
 import org.junit.jupiter.api.Assertions;
 import uk.co.jemos.podam.api.AttributeMetadata;
