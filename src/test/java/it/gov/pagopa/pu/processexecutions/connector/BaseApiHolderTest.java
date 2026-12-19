@@ -1,9 +1,9 @@
 package it.gov.pagopa.pu.processexecutions.connector;
 
-import it.gov.pagopa.pu.ciebatch.config.rest.ApiClientConfig;
-import it.gov.pagopa.pu.ciebatch.config.rest.BodyPrinterWhenErrorInterceptor;
-import it.gov.pagopa.pu.ciebatch.config.rest.HttpClientErrorJsonBodyHandler;
-import it.gov.pagopa.pu.ciebatch.exception.common.RestInvokeNotFoundException;
+import it.gov.pagopa.pu.processexecutions.config.rest.ApiClientConfig;
+import it.gov.pagopa.pu.processexecutions.config.rest.BodyPrinterWhenErrorInterceptor;
+import it.gov.pagopa.pu.processexecutions.config.rest.HttpClientErrorJsonBodyHandler;
+import it.gov.pagopa.pu.processexecutions.exception.common.RestInvokeNotFoundException;
 import org.junit.jupiter.api.Assertions;
 import org.mockito.ArgumentCaptor;
 import org.mockito.Mockito;
