@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.processexecutions.config;
 
-import it.gov.pagopa.pu.processexecutions.util.UtilitiesTest;
+import it.gov.pagopa.pu.processexecutions.utils.UtilitiesTest;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

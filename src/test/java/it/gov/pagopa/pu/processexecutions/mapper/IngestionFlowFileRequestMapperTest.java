@@ -5,7 +5,7 @@ import it.gov.pagopa.pu.processexecutions.enums.IngestionFlowFileStatus;
 import it.gov.pagopa.pu.processexecutions.enums.IngestionFlowFileTypeEnum;
 import it.gov.pagopa.pu.processexecutions.enums.ingestion.version.DpInstallmentsIngestionFlowFileVersion;
 import it.gov.pagopa.pu.processexecutions.model.IngestionFlowFile;
-import it.gov.pagopa.pu.processexecutions.util.TestUtils;
+import it.gov.pagopa.pu.processexecutions.utils.TestUtils;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;

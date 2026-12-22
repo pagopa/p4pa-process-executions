@@ -7,7 +7,7 @@ import it.gov.pagopa.pu.processexecutions.exception.common.NotFoundException;
 import it.gov.pagopa.pu.processexecutions.mapper.IngestionFlowFileRequestMapper;
 import it.gov.pagopa.pu.processexecutions.model.IngestionFlowFile;
 import it.gov.pagopa.pu.processexecutions.repository.IngestionFlowFileRepository;
-import it.gov.pagopa.pu.processexecutions.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.processexecutions.utils.ErrorCodeConstants;
 import org.springframework.stereotype.Service;
 
 @Service

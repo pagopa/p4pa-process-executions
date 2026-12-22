@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.processexecutions.util;
+package it.gov.pagopa.pu.processexecutions.utils;
 
 import java.time.ZoneId;
 import java.util.TimeZone;

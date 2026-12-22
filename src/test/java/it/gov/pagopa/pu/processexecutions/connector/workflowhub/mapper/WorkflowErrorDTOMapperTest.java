@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.processexecutions.connector.workflowhub.mapper;
 import it.gov.pagopa.pu.workflowhub.dto.generated.WorkflowErrorDTO;
 import it.gov.pagopa.pu.processexecutions.config.rest.PuErrorDTO;
 import it.gov.pagopa.pu.processexecutions.dto.generated.ErrorFieldDTO;
-import it.gov.pagopa.pu.processexecutions.util.TestUtils;
+import it.gov.pagopa.pu.processexecutions.utils.TestUtils;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
