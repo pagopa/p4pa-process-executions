@@ -7,7 +7,7 @@ import it.gov.pagopa.pu.processexecutions.exception.ExportFlowFileVersionNotSupp
 import it.gov.pagopa.pu.processexecutions.model.ExportFile;
 import it.gov.pagopa.pu.processexecutions.model.exportfile.ExportFileFilter;
 import it.gov.pagopa.pu.processexecutions.model.exportfile.ExportFileTypeVersions;
-import it.gov.pagopa.pu.processexecutions.util.ExportConstants;
+import it.gov.pagopa.pu.processexecutions.utils.ExportConstants;
 import jakarta.validation.constraints.NotNull;
 import org.springframework.stereotype.Service;
 

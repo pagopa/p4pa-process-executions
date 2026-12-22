@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.processexecutions.performancelogger;
 
-import it.gov.pagopa.pu.processexecutions.util.MemoryAppender;
+import it.gov.pagopa.pu.processexecutions.utils.MemoryAppender;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.ServletRequest;

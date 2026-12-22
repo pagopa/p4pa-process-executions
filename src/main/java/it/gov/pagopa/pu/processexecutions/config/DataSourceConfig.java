@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.processexecutions.config;
 
-import it.gov.pagopa.pu.processexecutions.util.SecurityUtils;
+import it.gov.pagopa.pu.processexecutions.utils.SecurityUtils;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.domain.AuditorAware;

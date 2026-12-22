@@ -4,14 +4,12 @@ import it.gov.pagopa.pu.processexecutions.connector.workflowhub.config.WorkflowH
 import it.gov.pagopa.pu.processexecutions.enums.IngestionFlowFileTypeEnum;
 import it.gov.pagopa.pu.processexecutions.exception.common.InvalidValueException;
 import it.gov.pagopa.pu.processexecutions.exception.common.RestInvokeInvalidValueException;
-import it.gov.pagopa.pu.processexecutions.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.processexecutions.utils.ErrorCodeConstants;
 import it.gov.pagopa.pu.workflowhub.dto.generated.CategoryEnum;
 import it.gov.pagopa.pu.workflowhub.dto.generated.WorkflowCreatedDTO;
-import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
 @Service
-@Slf4j
 public class IngestionFlowClient {
 
   private final WorkflowHubApisHolder workflowHubApisHolder;
